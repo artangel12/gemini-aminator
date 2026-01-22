@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Animator Pro",
+  "description": "A high-performance 2D animation suite inspired by FlipaClip, featuring multi-layer drawing, onion skinning, frame management, and AI-powered frame generation using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
